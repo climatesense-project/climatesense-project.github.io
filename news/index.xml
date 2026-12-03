@@ -17,7 +17,49 @@
 <width>144</width>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Wed, 07 Oct 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>LACK knowledge graph presented at WISE 2026</title>
+  <dc:creator>ClimateSense Team</dc:creator>
+  <link>https://climatesense-project.eu/news/posts/2026/12/03/lack-wise-2026.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Who funds this think tank? Who sits on the boards of several front groups? Which staff once worked for fossil fuel companies? Investigative journalists, fact-checkers, NGOs and policy analysts ask questions like these all the time. The answers often exist, but they are spread across separate sources and written as long-form text.</p>
+<p>On 1 November 2026, Enrico Daga (The Open University) presented the ClimateSense paper “From Fragmented Records to Actionable Intelligence: LACK, a Knowledge Graph for Climate Accountability Practitioners” online at the 27th International Conference on Web Information Systems Engineering (WISE 2026) in Venice. The paper will appear in the conference proceedings published by Springer.</p>
+<p>The authors are Enrico Daga, Monika Mačiulienė, Gregoire Burel, Jason Carvalho, Arianna Graciotti and Harith Alani, from the Knowledge Media Institute of The Open University, Kaunas University of Technology and the University of Groningen.</p>
+<section id="what-lack-is" class="level2">
+<h2 class="anchored" data-anchor-id="what-lack-is">What LACK is</h2>
+<p>LACK brings together two complementary sources: the DeSmog Climate Disinformation Database, which profiles individuals and think tanks, and InfluenceMap’s LobbyMap, which assesses how companies and industry associations engage with climate policy. LACK turns their profiles into linked data on who funds, employs, leads or works with whom, and when.</p>
+<p>The current release holds 27,945 people and organisations and 195,764 relations between them, with 8,260 links to Wikidata. Each relation extracted from the sources points back to the web page where it was found, so users can return to the original evidence. To the authors’ knowledge, LACK is the first openly published knowledge graph of climate lobbying networks.</p>
+</section>
+<section id="what-the-paper-shows" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-paper-shows">What the paper shows</h2>
+<ul>
+<li><strong>Quality.</strong> In a check of 300 extracted relations, 93% were correct. Dates were the weakest part, correct in 80% of cases.</li>
+<li><strong>Coverage.</strong> Prominent actors described in both sources are almost always linked to Wikidata. Many minor staff, consultants and short-lived coalitions are not, which can create duplicates.</li>
+<li><strong>Expert feedback.</strong> In the <a href="../../../../../news/posts/2026/05/05/lack-expert-survey.html">expert survey</a> we ran in spring 2026, the respondents rated LACK’s overall value at 4.6 out of 5. They asked for links to the political sphere, for intermediaries such as PR agencies and law firms, and for sources such as the EU Transparency Register.</li>
+</ul>
+<p>The next steps are regular data updates, removing duplicates, showing confidence and evidence for each statement, and a way for users to report errors.</p>
+</section>
+<section id="explore-lack" class="level2">
+<h2 class="anchored" data-anchor-id="explore-lack">Explore LACK</h2>
+<p>LACK is free to explore at <a href="https://climatesense-project.eu/lack/">climatesense-project.eu/lack</a>. The data and code are available on <a href="https://doi.org/10.5281/zenodo.19847768">Zenodo</a>.</p>
+<p>The connections in LACK are structural and come from public sources. They do not imply wrongdoing, shared intent or direct collaboration, and should be treated as research leads rather than evidence.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>Research Outputs</category>
+  <category>Conference</category>
+  <guid>https://climatesense-project.eu/news/posts/2026/12/03/lack-wise-2026.html</guid>
+  <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://climatesense-project.eu/images/lack-wise-2026.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
 <item>
   <title>Help us build better tools against climate misinformation</title>
   <dc:creator>ClimateSense Team</dc:creator>
