@@ -1,0 +1,38 @@
+---
+title: "LACK knowledge graph presented at WISE 2026"
+description: "A new ClimateSense paper describes LACK, an openly published knowledge graph of climate lobbying networks."
+author: ClimateSense Team
+categories:
+  - Research Outputs
+  - Conference
+date: "2026-12-03"
+image: ../../../../../images/lack-wise-2026.png
+image-alt: "LACK, a knowledge graph of climate lobbying networks: 27,945 people and organisations and 195,764 relations, presented at WISE 2026 in Venice"
+toc: false
+---
+
+Who funds this think tank? Who sits on the boards of several front groups? Which staff once worked for fossil fuel companies? Investigative journalists, fact-checkers, NGOs and policy analysts ask questions like these all the time. The answers often exist, but they are spread across separate sources and written as long-form text.
+
+On 1 November 2026, Enrico Daga (The Open University) presented the ClimateSense paper "From Fragmented Records to Actionable Intelligence: LACK, a Knowledge Graph for Climate Accountability Practitioners" online at the 27th International Conference on Web Information Systems Engineering (WISE 2026) in Venice. The paper will appear in the conference proceedings published by Springer.
+
+The authors are Enrico Daga, Monika Mačiulienė, Gregoire Burel, Jason Carvalho, Arianna Graciotti and Harith Alani, from the Knowledge Media Institute of The Open University, Kaunas University of Technology and the University of Groningen.
+
+## What LACK is
+
+LACK brings together two complementary sources: the DeSmog Climate Disinformation Database, which profiles individuals and think tanks, and InfluenceMap's LobbyMap, which assesses how companies and industry associations engage with climate policy. LACK turns their profiles into linked data on who funds, employs, leads or works with whom, and when.
+
+The current release holds 27,945 people and organisations and 195,764 relations between them, with 8,260 links to Wikidata. Each relation extracted from the sources points back to the web page where it was found, so users can return to the original evidence. To the authors' knowledge, LACK is the first openly published knowledge graph of climate lobbying networks.
+
+## What the paper shows
+
+- **Quality.** In a check of 300 extracted relations, 93% were correct. Dates were the weakest part, correct in 80% of cases.
+- **Coverage.** Prominent actors described in both sources are almost always linked to Wikidata. Many minor staff, consultants and short-lived coalitions are not, which can create duplicates.
+- **Expert feedback.** In the [expert survey](../../05/05/lack-expert-survey.qmd) we ran in spring 2026, the respondents rated LACK's overall value at 4.6 out of 5. They asked for links to the political sphere, for intermediaries such as PR agencies and law firms, and for sources such as the EU Transparency Register.
+
+The next steps are regular data updates, removing duplicates, showing confidence and evidence for each statement, and a way for users to report errors.
+
+## Explore LACK
+
+LACK is free to explore at [climatesense-project.eu/lack](https://climatesense-project.eu/lack/). The data and code are available on [Zenodo](https://doi.org/10.5281/zenodo.19847768).
+
+The connections in LACK are structural and come from public sources. They do not imply wrongdoing, shared intent or direct collaboration, and should be treated as research leads rather than evidence.
