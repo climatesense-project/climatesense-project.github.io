@@ -6,8 +6,6 @@ date: "2026-10-07"
 image: ../../../../../images/climatesense-sessions.png
 image-alt: "Join a ClimateSense session: online, 45 minutes, on 12 and 25 November 2026 at 09:00, 12:00 and 14:00 CET"
 toc: false
-aliases:
-  - /workshop-registration/
 ---
 
 ::: {.cs-lead}
