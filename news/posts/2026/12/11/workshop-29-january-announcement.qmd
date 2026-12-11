@@ -22,7 +22,7 @@ The workshop is in English and needs no technical background. Researchers from a
 |---|---|
 | 10:00-10:20 | Welcome and ClimateSense in brief |
 | 10:20-10:55 | LACK: look up an organisation you know, follow its links and check the sources |
-| 10:55-11:35 | The ClimateSense platform: search climate fact-checks and ask questions of the data in plain language |
+| 10:55-11:35 | The ClimateSense platform: search climate fact-checks and ask questions of the data in plain language, and a short open discussion: how useful is it to link claims and fact-checks to the places they are about? |
 | 11:35-12:00 | Discussion, short poll and next steps |
 
 ## Join us

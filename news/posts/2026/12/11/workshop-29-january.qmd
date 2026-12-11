@@ -223,7 +223,7 @@ Climate misinformation moves fast, crosses borders and borrows the look of scien
 | 10:00-10:10 | Welcome: why your feedback matters |
 | 10:10-10:20 | ClimateSense in brief: what we build and why |
 | 10:20-10:55 | [LACK](https://climatesense-project.eu/lack/), who is behind the climate debate: look up an organisation you know, follow its links and check the sources |
-| 10:55-11:35 | The ClimateSense platform: search over 12,000 climate fact-checks by place, language, date and type of argument, and ask questions of the data in plain language |
+| 10:55-11:35 | The ClimateSense platform: search over 12,000 climate fact-checks by place, language, date and type of argument, and ask questions of the data in plain language, and a short open discussion: how useful is it to link claims and fact-checks to the places they are about? |
 | 11:35-11:55 | Discussion: what would you use, what is missing? Short poll |
 | 11:55-12:00 | Next steps and how to stay involved |
 
