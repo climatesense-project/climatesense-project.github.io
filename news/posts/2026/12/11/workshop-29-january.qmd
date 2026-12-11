@@ -4,6 +4,8 @@ description: "Online workshop, Friday 29 January 2027, 10:00-12:00 CET."
 author: ClimateSense Team
 date: "2026-12-11"
 toc: false
+image: ../../../../../images/workshop-29-january-2027.png
+image-alt: "Test-drive ClimateSense: online workshop, Friday 29 January 2027, 10:00-12:00 CET"
 aliases:
   - /workshop-registration/
 ---
